@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="用 Jon Barron 的公开主页模板演示 GitHub Pages 发布与同址更新。">
+  <title>Personal Homepage Lab｜个人主页发布实验</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+  <main class="page">
+    <header class="bio">
+      <div class="bio-text">
+        <h1 class="name">Personal Homepage Lab</h1>
+        <p>这是一个个人主页发布实验。页面沿用 Jon Barron 公开模板的圆形头像、简短自述、链接栏和逐条项目版式。这里的项目记录演示如何整理静态文件、发布到 GitHub Pages，再用同一网址检查修改。</p>
+        <p class="bio-links">
+          <a href="#projects">实验记录</a> &nbsp;/&nbsp;
+          <a href="https://github.com/Bio-shine/homepage-lab">GitHub 仓库</a> &nbsp;/&nbsp;
+          <a href="https://jonbarron.info/">原主页</a>
+        </p>
+      </div>
+      <div class="bio-photo">
+        <a href="portrait.jpg"><img src="portrait.jpg" alt="课堂示例使用的 AI 虚构人物头像" width="480" height="480"></a>
+      </div>
+    </header>
+
+    <section class="section-header" id="projects">
+      <h2>项目记录</h2>
+      <p>两条记录对应建站和维护。每条都可以回到实际仓库核对。</p>
+    </section>
+
+    <section class="papers" aria-label="建站与维护">
+      <article class="paper highlighted" id="publish">
+        <div class="paper-media">
+          <div class="exercise-cover" aria-hidden="true">
+            <strong>01</strong>
+            <span>index.html</span>
+            <span>stylesheet.css</span>
+            <span>portrait.jpg</span>
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://github.com/Bio-shine/homepage-lab/tree/main" class="papertitle">静态文件与首次发布</a>
+          <div class="paper-venue">GitHub Pages · main / (root)</div>
+          <div class="paper-links"><a href="https://github.com/Bio-shine/homepage-lab/blob/main/index.html">HTML</a> / <a href="https://github.com/Bio-shine/homepage-lab/blob/main/stylesheet.css">CSS</a> / <a href="portrait.jpg">头像素材</a></div>
+          <p class="paper-desc">入口、样式和头像同层存放，HTML 用相对路径读取。仓库的 Pages 设置从 main 分支根目录发布。</p>
+        </div>
+      </article>
+
+      <article class="paper" id="update">
+        <div class="paper-media">
+          <div class="exercise-cover publish" aria-hidden="true">
+            <strong>02</strong>
+            <span>Commit</span>
+            <span>Deploy</span>
+            <span>Same URL</span>
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://github.com/Bio-shine/homepage-lab/commits/main/" class="papertitle">同一网址更新</a>
+          <div class="paper-venue" id="release-status">演示版本 V1：首次发布。</div>
+          <div class="paper-links"><a href="https://github.com/Bio-shine/homepage-lab/commits/main/">提交历史</a> / <a href="https://github.com/Bio-shine/homepage-lab/actions">部署记录</a></div>
+          <p class="paper-desc">修改这条演示版本记录后，提交到发布分支。部署成功后重新打开原网页，检查版本文字、导航与头像。</p>
+        </div>
+      </article>
+    </section>
+    <footer class="site-footer">
+      <p>课堂演示 · 头像为 AI 生成的虚构人物。模板来源 <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron 的公开个人主页代码</a>。</p>
+    </footer>
+  </main>
+</body>
+</html>
